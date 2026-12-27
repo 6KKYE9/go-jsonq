@@ -1,3 +1,4 @@
 *.exe
 *.test
 _*.txt
+_*.json
